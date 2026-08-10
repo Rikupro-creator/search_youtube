@@ -3,7 +3,7 @@
 
 import sys
 import io
-import json
+#import json
 
 # Force UTF-8 encoding for stdout/stderr
 if sys.stdout.encoding != 'utf-8':
