@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 import sys
-import io
+#import io
 import json
 
 # Force UTF-8 encoding for stdout/stderr
